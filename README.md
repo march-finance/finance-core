@@ -22,14 +22,14 @@ forge test --seed=42
 ```
 
 GitHub Actions runs on pushes, pull requests and manual dispatches. It installs
-the pinned March 0.5.0 release, checks/builds this package, and runs debug/release
+the pinned March 0.9.0 release, checks/builds this package, and runs debug/release
 tests and properties. No sibling repositories are required.
 Compile-time contract checks run with Z3.
 
 March library for exact amounts shared by traditional finance and crypto.
 Initialized with `forge init`; package version 0.1.0.
-The project pins March 0.5.0 in `.march-version` (install with
-`forge toolchain install v0.5.0`). Check the resolved compiler with
+The project pins March 0.9.0 in `.march-version` (install with
+`forge toolchain install v0.9.0`). Check the resolved compiler with
 `forge toolchain which`. When running `scripts/check-contracts.sh`, set
 `MARCH_COMPILER` to that compiler path if your global default differs.
 
