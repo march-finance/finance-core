@@ -1,6 +1,6 @@
 # finance-core guide
 
-Exact quantities, asset identity, explicit rounding and rates for March 0.5.0.
+Exact quantities, asset identity, explicit rounding and rates for March 0.9.0.
 This package has no production dependencies beyond the March standard library.
 
 ## Install in an application
@@ -12,8 +12,8 @@ Add to your existing `forge.toml` (merge with its existing `[deps]` section):
 finance-core = "0.1.0"
 ```
 
-Run `forge deps`. Pin the application's toolchain to `v0.5.0` in
-`.march-version`; install it with `forge toolchain install v0.5.0`.
+Run `forge deps`. Pin the application's toolchain to `v0.9.0` in
+`.march-version`; install it with `forge toolchain install v0.9.0`.
 Modules are referenced by their names, such as `FinanceAmount`, rather than
 a hyphenated package name. Commit the generated `forge.lock` in applications.
 
